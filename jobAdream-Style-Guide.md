@@ -1,6 +1,6 @@
 # jobAdream Style Guide
 
-# **1. 사용 Formatter 및 Linter**
+# **1. Language-specific Default Style Extention**
 
 ## 1.1. Python
 
