@@ -1,5 +1,3 @@
-# jobAdream Style Guide
-
 # **1. Language-specific Default Style Extention**
 
 ## 1.1. Python
