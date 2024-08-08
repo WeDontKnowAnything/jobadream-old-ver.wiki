@@ -9,6 +9,17 @@
 ## 1.2. JavaScript
 
 - **Formatter** : Prettier
+### 1.2.1. Prettier Setting
+```
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "semi": false,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "printWidth": 100,
+  "trailingComma": "none"
+}
+```
 - **Linter : ESLint**
 
 # **2. Code Style Rule**
