@@ -9,7 +9,6 @@
 ## 1.2. JavaScript
 
 - **Formatter** : Prettier
-### 1.2.1. Prettier Setting
 ```
 {
   "$schema": "https://json.schemastore.org/prettierrc",
