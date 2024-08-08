@@ -165,7 +165,7 @@ is_final_data = False  # 마지막 데이터인지 아닌지
 <type><is breakchange(!)>: <subject> // 제목
 ```
 
-- **제목 타입**: <type>
+- **제목 타입**: `<type>`
     - feat: 기능 (feature)
     - fix: 버그 수정
     - docs: 문서 작업 (documentation)
