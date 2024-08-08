@@ -9,6 +9,9 @@
 ## 1.2. JavaScript
 
 - **Formatter** : Prettier
+- **Linter : ESLint**
+
+### 1.2.1. Prettier Setting
 ```
 {
   "$schema": "https://json.schemastore.org/prettierrc",
@@ -19,7 +22,6 @@
   "trailingComma": "none"
 }
 ```
-- **Linter : ESLint**
 
 # **2. Code Style Rule**
 
