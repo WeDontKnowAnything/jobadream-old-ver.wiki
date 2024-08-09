@@ -99,7 +99,17 @@ is_final_data = False  # 마지막 데이터인지 아닌지
     - counters이나 iterators에서 사용할 때 (예. `i`, `j`, `k`, `v` 등)
     - `try/except`문에서 예외 식별자로 `e`를 사용할 때
 
-### 2.2.3. 매개변수 및 반환값 타입 어노테이션
+### 2.2.3. 문자열 포매팅
+
+- 문자열 포매팅(format)을 할 때 f-string 포매팅을 사용한다.
+    - 이유 : %Operator, str.format, f-string 3가지의 포매팅 속도를 비교하였을 때 f-string 속도가 가장 빠르다.
+- f 접두사를 붙여 사용
+```python
+name = 'jobAdream'
+print(f'Project : {name}')
+```
+
+### 2.2.4. 매개변수 및 반환값 타입 어노테이션
 
 > 상세설명 참조 : https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/#s3.19
 > 
