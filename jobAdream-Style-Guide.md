@@ -102,11 +102,14 @@ is_final_data = False  # 마지막 데이터인지 아닌지
 ### 2.2.3. 문자열 포매팅
 
 - 문자열 포매팅(format)을 할 때 f-string 포매팅을 사용한다.
-    - 이유 : %Operator, str.format, f-string 3가지의 포매팅 속도를 비교하였을 때 f-string 속도가 가장 빠르다.
+- 이유 
+    - %Operator, str.format, f-string 3가지의 포매팅 속도를 비교하였을 때 f-string 속도가 가장 빠르다.
+    - 표현식을 직접 평가하여 문자열에 삽입하기 때문에 추가적인 파싱이나 변환 작업 없이 직접적인 문자열 생성이 가능하다.
 - f 접두사를 붙여 사용
 ```python
 name = 'jobAdream'
-print(f'Project : {name}')
+print(f"Project : {name}")
+# 출력 : "Project : jobAdream"
 ```
 
 ### 2.2.4. 매개변수 및 반환값 타입 어노테이션
