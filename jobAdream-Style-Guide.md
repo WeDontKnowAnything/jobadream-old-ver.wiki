@@ -117,7 +117,7 @@ print(f"Project : {name}")
 > 상세설명 참조 : https://yosseulsin-job.github.io/Google-Python-Style-Guide-kor/#s3.19
 > 
 - 추후 수정이 불필요한 확정적으로 사용되는 타입들은 필히 명시
-- 반환값이 None인 경우에는 `return None` 명시 및 `→ None` 타입 명시 필수
+- 반환값이 None인 경우에는 `→ None` 타입 명시 필수
 
 ## 2.3. JavaScript ([Google JavaScript Style Guide](https://github.com/tipjs/javascript-style-guide?tab=readme-ov-file#%ED%95%A8%EC%88%98functions))
 
